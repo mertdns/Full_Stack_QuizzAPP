@@ -1,0 +1,129 @@
+# =========================
+
+# .NET / C# / ASP.NET Core
+
+# =========================
+
+## Build results
+
+bin/
+obj/
+out/
+
+## Visual Studio
+
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Rider / JetBrains
+
+.idea/
+
+## VS Code
+
+.vscode/
+
+## Logs
+
+*.log
+
+## NuGet
+
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## ASP.NET Scaffolding
+
+ScaffoldingReadMe.txt
+
+## Publish output
+
+publish/
+wwwroot/dist/
+
+## Entity Framework
+
+*.dbmdl
+*.jfm
+*.edmx.diagram
+
+## Secrets
+
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+## User-specific files
+
+*.rsuser
+
+## IIS / Azure
+
+*.publishsettings
+
+## OS files
+
+.DS_Store
+Thumbs.db
+
+## Node (eğer frontend varsa)
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+## Environment files
+
+.env
+.env.*
+
+## Coverage
+
+coverage/
+*.coverage
+*.coveragexml
+
+## Test results
+
+TestResults/
+
+## Dotnet tools
+
+.dotnet/
+
+## Temporary files
+
+*.tmp
+*.temp
+
+## Resharper
+
+_ReSharper*/
+*.DotSettings.user
+
+## Rider
+
+*.sln.iml
+
+## Backup & old files
+
+*.bak
+*.old
+*.orig
+
+## Docker
+
+docker-compose.override.yml
+
+## Generated files
+
+Generated/

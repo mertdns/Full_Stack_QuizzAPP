@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="QuizzAppBackend.API/QuizzAppBackend.API.csproj" />
+  <Project Path="QuizzAppBackend.DataAccess/QuizzAppBackend.DataAccess.csproj" />
+  <Project Path="QuizzAppBackend.DTO/QuizzAppBackend.DTO.csproj" />
+  <Project Path="QuizzAppBackend.Entites/QuizzAppBackend.Entites.csproj" />
+</Solution>
